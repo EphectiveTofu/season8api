@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("season8api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c746df8f6d3a62357ae6e1e5ca8e37922faf275")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e1cf2571da89188e5a93f59420eda804599ddcd")]
 [assembly: System.Reflection.AssemblyProductAttribute("season8api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("season8api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
